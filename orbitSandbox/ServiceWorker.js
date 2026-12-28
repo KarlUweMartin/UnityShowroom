@@ -1,4 +1,4 @@
-const cacheName = "Karl-OrbitSandbox-0.1";
+const cacheName = "KarlUweMartin.de-OrbitSandbox-0.5";
 const contentToCache = [
     "Build/OrbitSandbox_PWA.loader.js",
     "Build/OrbitSandbox_PWA.framework.js",
